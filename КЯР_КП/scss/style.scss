@@ -1,0 +1,45 @@
+$color-bg-primary: #FAF7F2;
+$color-dark: #2B2D2F;
+$color-text-light: #E2E2E2;
+
+$font-primary: 'Inter', sans-serif;
+$font-accent: 'Novoposelensky', serif;
+$font-logo: 'Jost', sans-serif;
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+body {
+  font-family: $font-primary;
+  background-color: $color-bg-primary;
+  color: $color-dark;
+  min-height: 100vh;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+
+@import 'components/_header';
+@import 'components/_buttons';
+@import 'components/_cards';
+@import 'components/_forms';
+@import 'components/_footer';
+@import 'components/_404';
+@import 'components/_catalog';
+@import 'components/_media';

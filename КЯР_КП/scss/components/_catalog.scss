@@ -1,0 +1,295 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.catalog-page {
+  background-color: $color-bg-primary;
+  padding: 41px 20px 45px; 
+  box-sizing: border-box;
+}
+
+.catalog-nav {
+  margin-bottom: 79px;
+
+  &__container {
+    max-width: 1128px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+
+   .btn--outline {
+      text-decoration: none;
+      letter-spacing: -0.4px;
+      padding-left: 0;
+      padding-right: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-indent: -0.4px; 
+    }
+
+    @media (max-width: 1168px) {
+      justify-content: center;
+    }
+  }
+}
+
+.catalog-section {
+  scroll-margin-top: 30px;
+  padding-top: 0;
+  margin-bottom: 0;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+
+  &__container {
+    max-width: 1128px;
+    margin: 0 auto;
+  }
+
+  &__title {
+    font-family: $font-accent;
+    font-size: 32px;
+    line-height: 29px;
+    font-weight: 400;
+    text-transform: uppercase;
+    color: $color-dark;
+    margin: -10px 0 43px;
+    letter-spacing: -0.8px;
+  }
+
+  &:nth-of-type(1) {
+    margin-bottom: 90px;
+  }
+
+  &:nth-of-type(2) {
+    margin-bottom: 161px;
+  }
+
+  &:nth-of-type(3) {
+    margin-bottom: 162px;
+  }
+
+  &:nth-of-type(4) {
+    margin-bottom: 0;
+  }
+}
+
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px 24px;
+
+  @media (max-width: 1024px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (max-width: 576px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.catalog-card {
+  position: relative;
+  width: 100%;
+  height: 342px;
+  background-color: #FFFFFF;
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+
+  &__favorite-btn {
+    position: absolute;
+    top: 18px;
+    right: 22px;
+    width: 24px;
+    height: 22px;
+    padding: 0;
+    border: none;
+    cursor: pointer;
+    z-index: 3;
+    transition: transform 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+    &:hover {
+      transform: scale(1.12);
+    }
+
+    &.is-favorite {
+      background-image: url("../images/hrt.png");
+      animation: heartPop 0.35s ease;
+    }
+  }
+
+  &__image-wrapper {
+    width: 100%;
+    height: 199px;
+    flex-shrink: 0;
+    background-color: #FFFFFF;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+  &__image {
+    width: 100%;
+    height: 100%;
+    max-width: 165px;
+    max-height: 165px;
+    object-fit: contain;
+    display: block;
+  }
+
+  &__info {
+    height: 143px;
+    background-color: #E2E2E2;
+    padding: 10px 15px 9px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: center;
+    box-sizing: border-box;
+  }
+
+  &__title {
+    font-family: $font-accent;
+    font-size: 20px;
+    font-weight: 400;
+    text-transform: uppercase;
+    color: $color-dark;
+    line-height: 1.1;
+    margin: 0;
+  }
+
+  &__desc {
+    font-family: $font-primary;
+    font-size: 16px;
+    font-weight: 300;
+    color: $color-dark;
+    line-height: 1.2;
+    margin: 11px 0 0;
+  }
+
+  &__price {
+    font-family: $font-primary;
+    font-size: 16px;
+    font-weight: 300;
+    color: $color-dark;
+    line-height: 1.2;
+    margin: 7px 0 0;
+  }
+
+  .btn--select-size {
+    margin-top: auto;
+  }
+
+   &--wide {
+    grid-column: span 2;
+
+    @media (max-width: 576px) {
+      grid-column: span 1;
+    }
+
+    .catalog-card__image-wrapper {
+      height: 199px;
+      flex: 0 0 199px;
+      padding: 20px 30px;
+    }
+
+    .catalog-card__image {
+      max-width: 100%;
+      max-height: 100%;
+    }
+
+    .catalog-card__info {
+      height: 143px;
+      flex: 0 0 143px;
+      background-color: #E2E2E2;
+      padding: 36px 56px 36px;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: stretch;
+      text-align: left;
+    }
+
+   .catalog-card__meta {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: flex-start;
+      gap: 12px;
+
+      .catalog-card__title {
+        letter-spacing: -0.1px;
+      }
+
+      .catalog-card__desc {
+        letter-spacing: 0.1px;
+      }
+    }
+
+    .catalog-card__purchase {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      height: 100%;
+      width: 131px;
+
+      .catalog-card__price {
+        margin-top: 2px;
+      }
+    }
+
+    .btn--buy {
+      text-transform: uppercase;
+      width: 131px;
+      height: 32px; 
+      padding: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+}
+
+#earrings,
+#pendants,
+.catalog-section ~ .catalog-section {
+  .catalog-card:not(.catalog-card--wide) {
+    .catalog-card__info {
+      padding: 13px 15px 6px; 
+    }
+
+    .catalog-card__desc {
+      margin: 11px 0 0;
+    }
+
+    .catalog-card__price {
+      margin: 7px 0 0;
+    }
+  }
+}
+
+#bracelets {
+  height: auto; 
+  padding-bottom: 0;
+  margin-bottom: 0;
+
+  .catalog-section__title {
+    margin: -10px 0 46px;
+    letter-spacing: -0.7px;
+    transform: translateY(3px);
+  }
+
+  .catalog-grid {
+    gap: 30px 23px;
+  }
+}

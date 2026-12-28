@@ -1,0 +1,290 @@
+.footer {
+  width: 100%;
+  height: 235px !important;
+  min-height: 235px !important;
+  max-height: 235px !important;
+  padding: 24px 0 20px !important; 
+  margin: 0 !important;
+  box-sizing: border-box;
+  background: url('../images/footer.png') center/cover no-repeat;
+  background-color: #E2E2E2;
+  border-top: 1px solid rgba($color-dark, 0.1);
+  overflow: hidden;
+
+  &__container {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    max-width: 1132px;
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+
+    @media (max-width: 1168px) {
+      padding: 0 20px;
+    }
+  }
+
+    &__column {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+
+    &--subscribe {
+      width: 360px;
+      padding-left: 0;
+      box-sizing: border-box;
+      flex-shrink: 0;
+      margin-right: 117px;
+    }
+
+    &:nth-child(2) {
+      width: 98px;
+      flex-shrink: 0;
+      margin-right: 94px;
+    }
+
+    &:nth-child(3) {
+      width: 178px;
+      flex-shrink: 0;
+      margin-right: 25px;
+    }
+
+    &--contacts {
+      flex: 1;
+      padding-top: 3px !important; 
+    }
+  }
+}
+
+.subscribe {
+  margin-bottom: 24px;
+  padding-top: 3px; 
+
+  &__title {
+    font-family: $font-primary;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.25;
+    letter-spacing: 0.35px;
+    color: $color-dark;
+    margin-bottom: 0;
+  }
+
+  &__subtitle {
+    font-family: $font-primary;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.25;
+    letter-spacing: 0.35px;
+    color: $color-dark;
+    margin-bottom: 11px; 
+  }
+
+  form,
+  &__form {
+    position: relative;
+    width: 360px !important; 
+    height: 40px !important;
+    min-height: 40px !important;
+    display: flex;
+    align-items: center;
+  }
+
+  input,
+  &__input {
+    width: 360px !important; 
+    height: 40px !important;
+    min-height: 40px !important;
+    padding: 0 65px 0 18px !important;
+    border-radius: 31px !important;
+    border: none !important;
+    background-color: #FFFFFF;
+    font-family: $font-primary;
+    font-size: 16px;
+    letter-spacing: 0.4px !important;
+    color: $color-dark;
+    box-sizing: border-box;
+
+    &::placeholder {
+      color: rgba($color-dark, 0.4);
+    }
+  }
+
+  button,
+  &__btn {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 46px !important;
+    height: 22px !important;
+    border-radius: 31px !important;
+    border: 1px solid $color-dark !important;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    padding: 0;
+  }
+}
+
+.socials {
+  display: flex;
+  gap: 50px !important;
+  align-items: center;
+  margin-left: 15px !important;
+  margin-top: 17px !important;
+
+  &__link {
+    display: inline-block;
+    width: 44px !important;
+    height: 44px !important;
+    flex-shrink: 0;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+
+    &:hover {
+      opacity: 0.8;
+    }
+
+     &--instagram {
+      background-image: url('../images/icon-instagram.svg');
+    }
+
+    &--telegram {
+      width: 44px !important;
+      height: 38px !important;
+      transform: translate(2px, -1px) !important;
+      background-image: url('../images/icon-telegram.svg');
+    }
+
+    &--vk {
+      width: 44px !important;
+      height: 38px !important;
+      transform: translate(6px, 6px) scale(1.15) !important; 
+      background-image: url('../images/icon-vk.svg');
+    }
+  }
+}
+
+.footer-nav {
+  padding-top: 3px !important; 
+  transform: translateX(4px); 
+
+  &__list {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 35px !important; 
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  &__item {
+    margin: 0 !important;
+    padding: 0 !important;
+    line-height: 1.2 !important;
+  }
+
+  &__link {
+    display: inline-block;
+    font-family: $font-primary;
+    font-size: 16px !important;
+    line-height: 1.2 !important;
+    letter-spacing: 0.35px !important;
+    color: $color-dark;
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+
+    &:hover {
+      opacity: 0.6;
+    }
+  }
+}
+
+.footer-contacts {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 16px !important;
+
+  &__item {
+    display: flex !important;
+    align-items: center !important;
+
+    &--email {
+      gap: 6px !important;
+
+      .footer-contacts__icon {
+        width: 44px !important;
+        height: 43px !important;
+        object-fit: contain;
+        transform: translate(-5px, -2px) !important; 
+      }
+
+      .footer-contacts__content {
+        transform: translate(-3px, -2px) !important; 
+        gap: 1px !important;
+      }
+    }
+
+    &--phone {
+      margin-left: -14px !important;
+      gap: 4px !important;
+      transform: translateY(-4px) !important;
+
+      .footer-contacts__icon {
+        width: 58px !important;
+        height: 58px !important;
+        object-fit: contain;
+        transform: scale(1.18) translate(0px, 8px) !important; 
+      }
+
+      .footer-contacts__content {
+        transform: translate(-1px, 10px) !important; 
+        gap: 18px !important; 
+      }
+
+      .footer-contacts__link {
+        letter-spacing: 0.45px !important;
+      }
+    }
+  }
+
+  &__icon {
+    display: block !important;
+    flex-shrink: 0 !important;
+  }
+
+  &__content {
+    display: flex !important;
+    flex-direction: column !important;
+  }
+
+  &__label {
+    font-family: $font-primary;
+    font-size: 16px !important;
+    font-weight: 400 !important;
+    line-height: 1.2 !important;
+    letter-spacing: 0.3px !important;
+    color: $color-dark;
+  }
+
+  &__link {
+    font-family: $font-primary;
+    font-size: 16px !important;
+    font-weight: 400 !important;
+    line-height: 1.2 !important;
+    letter-spacing: 0.3px !important;
+    color: $color-dark;
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+
+    &:hover {
+      opacity: 0.7;
+    }
+  }
+}

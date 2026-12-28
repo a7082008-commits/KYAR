@@ -1,0 +1,173 @@
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+
+  &--primary {
+    width: 358px;
+    height: 45px;
+    border: 1px solid $color-dark;
+    border-radius: 59px;
+    color: $color-dark;
+    font-size: 16px;
+
+    &:hover {
+      background-color: $color-dark;
+      color: $color-bg-primary;
+    }
+  }
+
+  &--outline {
+    width: 264px;
+    height: 69px;
+    border: 1px solid $color-dark;
+    border-radius: 77px;
+    color: $color-dark;
+    font-family: $font-primary;
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: uppercase;
+
+    &:hover {
+      background-color: $color-dark;
+      color: $color-bg-primary;
+    }
+  }
+
+  &--buy {
+    width: 131px;
+    height: 33px;
+    border: 1px solid $color-dark;
+    border-radius: 38px;
+    font-size: 14px;
+    text-transform: uppercase;
+    background: transparent;
+    color: $color-dark;
+
+    &:hover {
+      background-color: $color-dark;
+      color: #FFFFFF;
+    }
+  }
+
+  &--thumb-size {
+    width: 100%;
+    max-width: 150px;
+    height: 30px;
+    border: 1px solid rgba($color-dark, 0.4);
+    border-radius: 30px;
+    font-size: 11px;
+    background: transparent;
+    color: $color-dark;
+
+    &:hover {
+      background-color: $color-dark;
+      color: #FFFFFF;
+      border-color: $color-dark;
+    }
+  }
+
+  &--select-size {
+    width: 159px;
+    height: 33px;
+    border: 1px solid $color-dark;
+    border-radius: 42px;
+    background: transparent;
+    color: $color-dark;
+    font-family: $font-primary;
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+
+    &:hover {
+      background-color: $color-dark;
+      color: #FFFFFF;
+    }
+  }
+
+  &--submit {
+    width: 100%;
+    max-width: 552px; 
+    height: 76px;
+    margin-top: 0;
+    background-color: $color-dark;
+    color: #E2E2E2;
+    border: none;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 2px;
+
+    &:hover {
+      background-color: lighten($color-dark, 10%);
+      color: #FFFFFF;
+    }
+  }
+
+  &--not-found {
+   display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 552px;
+  height: 76px;
+  background-color: $color-dark; 
+  color: #E2E2E2;
+  border: none;
+  border-radius: 90px;
+  font-family: $font-primary;
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+
+  &:hover {
+    background-color: lighten($color-dark, 10%);
+    color: #FFFFFF;
+  }
+
+  @media (max-width: 576px) {
+    height: 60px;
+    font-size: 16px;
+  }
+}
+}
+
+.card-collection-btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 170px; 
+  height: 52px; 
+  padding: 0;
+  box-sizing: border-box;
+  background-color: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: none;
+  border-radius: 50px;
+  font-family: $font-primary;
+  font-size: 15px; 
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #2c2c2c;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: scale(1.03);
+  }
+
+  &:active {
+    transform: scale(0.98);
+  }
+}

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iскра – Ювелирные украшения премиум-класса</title>
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body class="page">
+<header class="header page__header">
+    <a href="glavnaya.html" class="header__logo logo">
+        <img src="images\iskra.png" alt="" class="logo__icon">
+        <span class="logo__text">іскра</span>
+    </a>
+    
+    <nav class="header__nav nav">
+        <ul class="nav__list">
+            <li class="nav__item"><a href="catalog.html" class="nav__link">Каталог</a></li>
+            <li class="nav__item"><a href="collections.html" class="nav__link">Коллекции</a></li>
+            <li class="nav__item"><a href="contact.html" class="nav__link">Контакты</a></li>
+        </ul>
+    </nav>
+    
+    <div class="header__actions actions">
+        <button class="actions__btn actions__btn--search" aria-label="Поиск">
+            <img src="images\search.png" alt="" aria-hidden="true">
+        </button>
+        <button class="actions__btn actions__btn--cart" aria-label="Корзина">
+            <img src="images\korzina.png" alt="" aria-hidden="true">
+        </button>
+        <button class="actions__btn actions__btn--profile" aria-label="Личный кабинет">
+            <img src="images\profile.png" alt="" aria-hidden="true">
+        </button>
+    </div>
+</header>
+
+<section class="hero page__hero">
+    <div class="hero__container">
+        
+        <article class="banner banner--main">
+            <div class="banner__image-wrapper">
+                <img class="banner__image" src="images\gl1.jpg" alt="Ювелирные украшения на фоне шахматной доски">
+            </div>
+            <div class="banner__overlay">
+                <h1 class="banner__title">Роскошь в деталях</h1>
+                <p class="banner__subtitle">Ювелирные украшения премиум-класса</p>
+            </div>
+        </article>
+
+        <article class="banner banner--promo">
+            <div class="banner__image-wrapper">
+                <img class="banner__image" src="images\gl2.jpg" alt="Девушка с цветком в ювелирных украшениях">
+            </div>
+            <div class="banner__overlay">
+                <h2 class="banner__title">Скидка 15 %</h2>
+                <p class="banner__subtitle">На первую покупку</p>
+            </div>
+        </article>
+        
+    </div>
+    
+    <a href="catalog.html" class="btn btn--primary hero__btn">ВЫБРАТЬ УКРАШЕНИЕ</a>
+</section>
+
+    <section class="catalog page__catalog">
+        <div class="catalog__grid">
+            
+            <article class="card catalog__item">
+                <div class="card__image-wrapper">
+                    <img class="card__image" src="images\ring.jpg" alt="Золотые кольца">
+                </div>
+                <a href="#" class="btn btn--outline card__btn">ЗОЛОТЫЕ КОЛЬЦА</a>
+            </article>
+            
+            <article class="card catalog__item">
+                <div class="card__image-wrapper">
+                    <img class="card__image" src="images\earrings.jpg" alt="Золотые серьги">
+                </div>
+                <a href="#" class="btn btn--outline card__btn">ЗОЛОТЫЕ СЕРЬГИ</a>
+            </article>
+
+            <article class="card catalog__item">
+                <div class="card__image-wrapper">
+                    <img class="card__image" src="images\neck.jpg" alt="Подвески">
+                </div>
+                <a href="#" class="btn btn--outline card__btn">ПОДВЕСКИ</a>
+            </article>
+
+            <article class="card catalog__item">
+                <div class="card__image-wrapper">
+                    <img class="card__image" src="images\bracelet.jpg" alt="Браслеты">
+                </div>
+                <a href="#" class="btn btn--outline card__btn">БРАСЛЕТЫ</a>
+            </article>
+
+        </div>
+    </section>
+
+   <section class="collections">
+  <div class="collections__container">
+
+    <h2 class="collections__title">Коллекции</h2>
+
+    <div class="collections__grid">
+
+      <article class="collections__card card-collection card-collection--sea">
+        <div class="card-collection__image-wrapper">
+          <img class="card-collection__image" src="images\sea.jpg" alt="Коллекция The Sea">
+        </div>
+        <a href="catalog.html">
+        <div class="card-collection__overlay">
+          <button type="button" class="card-collection-btn">The Sea</button>
+        </div>
+        </a>
+      </article>
+
+      <article class="collections__card card-collection card-collection--hearts">
+        <div class="card-collection__image-wrapper">
+          <img class="card-collection__image" src="images\hearts.jpg" alt="Коллекция Iron Hearts">
+        </div>
+        <div class="card-collection__overlay">
+          <button type="button" class="card-collection-btn">Iron Hearts</button>
+        </div>
+      </article>
+
+      <article class="collections__card card-collection card-collection--flowers">
+        <div class="card-collection__image-wrapper">
+          <img class="card-collection__image" src="images\flowers.jpg" alt="Коллекция Flowers">
+        </div>
+        <div class="card-collection__overlay">
+          <button type="button" class="card-collection-btn">Flowers</button>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<footer class="footer page__footer">
+    <div class="footer__container">
+        
+        <div class="footer__column footer__column--subscribe">
+            <div class="subscribe">
+                <p class="subscribe__title">Не пропустите скидки!</p>
+                <p class="subscribe__subtitle">Подпишитесь на нашу рассылку</p>
+                
+                <form class="form subscribe__form" action="#">
+                    <div class="form__field-wrapper">
+                        <input class="form__input" type="email" placeholder="Электронная почта" required>
+                        <button class="form__submit-btn" type="submit" aria-label="Отправить">
+                            <img src="images\Arrow.png" alt="" aria-hidden="true">
+                        </button>
+                    </div>
+                </form>
+            </div>
+            
+            <div class="socials footer__socials">
+                <a href="#" class="socials__link socials__link--instagram" aria-label="Instagram">
+                    <img src="images\inst.png" alt="" aria-hidden="true">
+                </a>
+                <a href="#" class="socials__link socials__link--telegram" aria-label="Telegram">
+                    <img src="images\tg.png" alt="" aria-hidden="true">
+                </a>
+                <a href="#" class="socials__link socials__link--vk" aria-label="ВКонтакте">
+                    <img src="images\vkn.png" alt="" aria-hidden="true">
+                </a>
+            </div>
+        </div>
+
+        <div class="footer__column">
+            <nav class="footer-nav">
+                <ul class="footer-nav__list">
+                    <li class="footer-nav__item"><a href="#" class="footer-nav__link">Каталог</a></li>
+                    <li class="footer-nav__item"><a href="#" class="footer-nav__link">Магазины</a></li>
+                    <li class="footer-nav__item"><a href="#" class="footer-nav__link">Акции</a></li>
+                    <li class="footer-nav__item"><a href="#" class="footer-nav__link">Коллекции</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="footer__column">
+            <nav class="footer-nav">
+                <ul class="footer-nav__list">
+                    <li class="footer-nav__item"><a href="#" class="footer-nav__link">Блог</a></li>
+                    <li class="footer-nav__item"><a href="#" class="footer-nav__link">Вакансии</a></li>
+                    <li class="footer-nav__item"><a href="#" class="footer-nav__link">О компании</a></li>
+                    <li class="footer-nav__item"><a href="#" class="footer-nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="footer__column footer__column--contacts">
+            <div class="footer-contacts">
+                <div class="footer-contacts__item footer-contacts__item--email">
+                    <img src="images\email.png" alt="" class="footer-contacts__icon" aria-hidden="true">
+                    <div class="footer-contacts__content">
+                        <span class="footer-contacts__label">Email</span>
+                        <a href="mailto:@iskra.com" class="footer-contacts__link">@iskra.com</a>
+                    </div>
+                </div>
+                
+                <div class="footer-contacts__item footer-contacts__item--phone">
+                    <img src="images\telefon.png" alt="" class="footer-contacts__icon" aria-hidden="true">
+                    <div class="footer-contacts__content">
+                        <span class="footer-contacts__label">Горячая линия</span>
+                        <a href="tel:+375294119025" class="footer-contacts__link">+375(29)411-90-25</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</footer>
+</body>
+</html>
